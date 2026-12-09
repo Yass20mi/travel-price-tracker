@@ -14,3 +14,7 @@ ne plus manquer une bonne occasion, notamment pour les fêtes de fin d'année.
 - **Automatisation :** schedule / GitHub Actions
 - **Déploiement :** Docker
 
+## Difficultés rencontrées
+- Opodo renvoie une erreur 403 (protection anti-robots) : les sites de réservation
+  de vols bloquent le scraping. J'ai donc choisi de passer par une API officielle
+  pour les prix des vols.
