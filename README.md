@@ -26,3 +26,7 @@ Au départ, j'ai choisi de scraper le site Opodo pour suivre les prix des vols A
   2. le code de réponse d'une première requête simple (200 = accessible,
      403/429 = bloqué)
   3.Je cherche donc un site qui autorise la collecte de ses données.
+
+
+
+<img width="821" height="322" alt="AdobeExpressPhotos_c0e628a295ad4045a3fa724ac03f0d39_CopyEdited" src="https://github.com/user-attachments/assets/2fec22be-1b2f-4bd4-9fcf-6d2cd803537f" />
