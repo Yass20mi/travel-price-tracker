@@ -7,3 +7,10 @@ les surveiller à la main. J'ai donc décidé de construire un outil qui suit le
 prix automatiquement et m'alerte dès qu'une baisse intéressante apparaît, pour
 ne plus manquer une bonne occasion, notamment pour les fêtes de fin d'année.
 
+## Technologies
+- **Langage :** Python
+- **Scraping :** Requests, BeautifulSoup, Selenium (pages dynamiques)
+- **Données :** Pandas, SQLite
+- **Automatisation :** schedule / GitHub Actions
+- **Déploiement :** Docker
+
