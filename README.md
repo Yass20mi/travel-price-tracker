@@ -84,7 +84,7 @@ Voyages Pirates publie chaque jour des bons plans voyage (vols, séjours) à pri
 - **Vie privée (RGPD) :** le scraper collecte uniquement les offres (destination, prix, dates, lien), jamais les commentaires ou pseudos des utilisateurs.
 - **Droit d'auteur :** les photos du site proviennent de banques d'images protégées. Le scraper ne télécharge aucune image.
 - **Respect du serveur :** une pause entre chaque requête et une seule collecte par jour.
-- **Transparence :** le scraper s'identifie avec un User-Agent *Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36**.
+- **User agent :* *Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36**.
 
 ## Auteure
 Grace Diagoné, étudiante en Computer Science and Data Science à l'ESILV
