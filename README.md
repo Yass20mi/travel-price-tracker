@@ -21,7 +21,6 @@ Au départ, j'ai choisi de scraper le site Opodo pour suivre les prix des vols A
 **Décision :** j'ai choisi de ne pas contourner cette protection par respect des règles du site et du cadre légal.
 
 ### Ce que j'en retiens
-- Le robots.txt indique les règles du site, mais une page autorisée peut quand même être bloquée par une protection anti-robots.
 - Avant de scraper un site, je vérifie désormais systématiquement :
   1. le fichier `robots.txt` 
   2. le code de réponse d'une première requête simple (200 = accessible,
