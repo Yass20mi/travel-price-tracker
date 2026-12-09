@@ -1,11 +1,7 @@
 # Travel-Price-Tracker
 Recevoir des alertes à chaque fois que le prix du voyage baisse
 ## Pourquoi ce projet
-En tant qu'étudiante, je ne peux pas me permettre de payer un voyage au prix fort.
-Les prix des vols et des hôtels changent tous les jours, et il est impossible de
-les surveiller à la main. J'ai donc décidé de construire un outil qui suit les
-prix automatiquement et m'alerte dès qu'une baisse intéressante apparaît, pour
-ne plus manquer une bonne occasion, notamment pour les fêtes de fin d'année.
+En tant qu'étudiante, je ne peux pas me permettre de payer un voyage au prix fort. Les prix des vols et des hôtels changent tous les jours, et il est impossible de les surveiller à la main. J'ai donc décidé de construire un outil qui suit les prix automatiquement et m'alerte dès qu'une baisse intéressante apparaît, pourne plus manquer une bonne occasion, notamment pour les fêtes de fin d'année.
 
 ## Technologies
 - **Langage :** Python
@@ -15,6 +11,19 @@ ne plus manquer une bonne occasion, notamment pour les fêtes de fin d'année.
 - **Déploiement :** Docker
 
 ## Difficultés rencontrées
-- Opodo renvoie une erreur 403 (protection anti-robots) : les sites de réservation
-  de vols bloquent le scraping. J'ai donc choisi de passer par une API officielle
-  pour les prix des vols.
+
+### Opodo : scraping bloqué
+Au départ, j'ai choisi de scraper le site Opodo pour suivre les prix des vols Air Côte d'Ivoire.
+
+- **Vérification du robots.txt :** 
+- **Test avec Requests :** le serveur a renvoyé une **erreur 403**. Le site utilise une protection anti-robots qui bloque les requêtes automatisées.
+
+**Décision :** j'ai choisi de ne pas contourner cette protection par respect des règles du site et du cadre légal.
+
+### Ce que j'en retiens
+- Le robots.txt indique les règles du site, mais une page autorisée peut quand même être bloquée par une protection anti-robots.
+- Avant de scraper un site, je vérifie désormais systématiquement :
+  1. le fichier `robots.txt` 
+  2. le code de réponse d'une première requête simple (200 = accessible,
+     403/429 = bloqué)
+  3.Je cherche donc un site qui autorise la collecte de ses données.
